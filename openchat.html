@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEARTlove</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="5dd5817f16664b8e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+        globalThis.tailwind = globalThis.tailwind || {};
+        globalThis.tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'accent': '#D9822B',
+                        'success': '#2E6F56',
+                        'warning': '#B26306',
+                        'light-primary': '#983224',
+                        'light-on-primary': '#FFFFFF',
+                        'light-primary-container': '#B84A39',
+                        'light-on-primary-container': '#FFEDEA',
+                        'light-secondary': '#8F4E00',
+                        'light-on-secondary': '#FFFFFF',
+                        'light-secondary-container': '#FEA047',
+                        'light-on-secondary-container': '#6D3A00',
+                        'light-tertiary': '#005F5E',
+                        'light-on-tertiary': '#FFFFFF',
+                        'light-tertiary-container': '#007A79',
+                        'light-on-tertiary-container': '#ABFFFD',
+                        'light-error': '#BA1A1A',
+                        'light-on-error': '#FFFFFF',
+                        'light-error-container': '#FFDAD6',
+                        'light-on-error-container': '#93000A',
+                        'light-background': '#FFF8F6',
+                        'light-on-background': '#241917',
+                        'light-surface': '#FFF8F6',
+                        'light-surface-dim': '#EAD5D2',
+                        'light-surface-bright': '#FFF8F6',
+                        'light-surface-container-lowest': '#FFFFFF',
+                        'light-surface-container-low': '#FFF0EE',
+                        'light-surface-container': '#FFE9E5',
+                        'light-surface-container-high': '#F9E4E0',
+                        'light-surface-container-highest': '#F3DEDA',
+                        'light-on-surface': '#241917',
+                        'light-surface-variant': '#FBDCD6',
+                        'light-on-surface-variant': '#57423E',
+                        'light-outline': '#8A716D',
+                        'light-outline-variant': '#DEC0BB',
+                        'light-inverse-surface': '#3A2D2B',
+                        'light-inverse-on-surface': '#FFEDEA',
+                        'light-inverse-primary': '#FFB4A7',
+                        'dark-primary': '#FFB4A7',
+                        'dark-on-primary': '#640C04',
+                        'dark-primary-container': '#B84A39',
+                        'dark-on-primary-container': '#FFEDEA',
+                        'dark-secondary': '#FFB77A',
+                        'dark-on-secondary': '#4C2700',
+                        'dark-secondary-container': '#AC5E00',
+                        'dark-on-secondary-container': '#FFF7F3',
+                        'dark-tertiary': '#7AD5D4',
+                        'dark-on-tertiary': '#003736',
+                        'dark-tertiary-container': '#007A79',
+                        'dark-on-tertiary-container': '#ABFFFD',
+                        'dark-error': '#FFB4AB',
+                        'dark-on-error': '#690005',
+                        'dark-error-container': '#93000A',
+                        'dark-on-error-container': '#FFDAD6',
+                        'dark-background': '#1B110F',
+                        'dark-on-background': '#F3DEDA',
+                        'dark-surface': '#1B110F',
+                        'dark-surface-dim': '#1B110F',
+                        'dark-surface-bright': '#433634',
+                        'dark-surface-container-lowest': '#150C0A',
+                        'dark-surface-container-low': '#241917',
+                        'dark-surface-container': '#281D1B',
+                        'dark-surface-container-high': '#332725',
+                        'dark-surface-container-highest': '#3F3230',
+                        'dark-on-surface': '#F3DEDA',
+                        'dark-surface-variant': '#57423E',
+                        'dark-on-surface-variant': '#DEC0BB',
+                        'dark-outline': '#A58B86',
+                        'dark-outline-variant': '#57423E',
+                        'dark-inverse-surface': '#F3DEDA',
+                        'dark-inverse-on-surface': '#3A2D2B',
+                        'dark-inverse-primary': '#A43B2C',
+                    },
+                    borderRadius: {
+                        'sm': '6px',
+                        'DEFAULT': '10px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '24px',
+                        'full': '9999px',
+                    },
+                    spacing: {
+                        'gutter-xs': '4px',
+                        'gutter-sm': '8px',
+                        'gutter-md': '16px',
+                        'gutter-lg': '24px',
+                        'gutter-xl': '32px',
+                        'section': '48px',
+                        'page-margin': '16px',
+                    },
+                    fontFamily: {
+                        'display': ['"Anuphan"', 'sans-serif'],
+                        'headline': ['"Anuphan"', 'sans-serif'],
+                        'title': ['"Anuphan"', 'sans-serif'],
+                        'body': ['"Sarabun"', 'sans-serif'],
+                        'label': ['"Anuphan"', 'sans-serif'],
+                        'mono': ['"JetBrains Mono"', 'monospace'],
+                    },
+                    fontSize: {
+                        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+                        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+                        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+                        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+                        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+                        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+                        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+                        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+                        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+                        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+                        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+                        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+                    },
+                    transitionDuration: {
+                        'state-change': '140ms',
+                        'surface-enter': '260ms',
+                        'surface-exit': '160ms',
+                    },
+                    transitionDelay: {
+                        'state-change': '0ms',
+                        'surface-enter': '0ms',
+                        'surface-exit': '0ms',
+                    },
+                    transitionTimingFunction: {
+                        'state-change': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+                        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+                        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+                    },
+                },
+            },
+        };
+        if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&amp;family=Sarabun:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined,
+        .material-symbols-rounded,
+        .material-symbols-sharp,
+        .material-icons {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            line-height: 1 !important;
+            box-sizing: content-box;
+            overflow: hidden;
+            white-space: nowrap;
+            direction: ltr;
+            vertical-align: middle;
+        }
+
+        @keyframes ripple-expand {
+            0% {
+                transform: translate(-50%, -50%) scale(0);
+                opacity: 0.45;
+            }
+
+            100% {
+                transform: translate(-50%, -50%) scale(4);
+                opacity: 0;
+            }
+        }
+
+        .btn-ripple-circle {
+            position: absolute;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.55);
+            pointer-events: none;
+            width: 48px;
+            height: 48px;
+            animation: ripple-expand 520ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        .btn-ripple-dark {
+            background: rgba(152, 50, 36, 0.16);
+        }
+
+        @keyframes sheen-sweep {
+            0% {
+                transform: translateX(-120%) skewX(-18deg);
+            }
+
+            100% {
+                transform: translateX(220%) skewX(-18deg);
+            }
+        }
+
+        .btn-sheen::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            width: 45%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+            transform: translateX(-120%) skewX(-18deg);
+            pointer-events: none;
+        }
+
+        .btn-sheen:hover::after {
+            animation: sheen-sweep 750ms ease-out;
+        }
+
+        @keyframes surface-pop-in {
+            0% {
+                opacity: 0;
+                transform: translateY(8px) scale(0.985);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .animate-surface-in {
+            animation: surface-pop-in 260ms cubic-bezier(0.2, 0, 0, 1) forwards;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .btn-ripple-circle,
+            .animate-surface-in {
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+    <div class="relative min-h-[1024px] flex flex-col bg-gradient-to-br from-light-surface via-light-surface-container-low to-light-surface-container overflow-x-hidden pb-24 md:pb-gutter-lg"
+        data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+        <!-- Warm Ambient Backdrop Orbs -->
+        <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden z-0">
+            <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-light-primary-container/10 blur-3xl"></div>
+            <div class="absolute top-1/3 -right-24 w-80 h-80 rounded-full bg-light-secondary-container/15 blur-3xl">
+            </div>
+            <div class="absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-light-tertiary-container/10 blur-3xl">
+            </div>
+        </div>
+
+        <!-- Responsive Top Navigation Shell (Warm Glass) -->
+        <header
+            class="sticky top-0 z-30 bg-light-surface/75 backdrop-blur-md border-b border-light-outline-variant/50 shadow-[0_4px_20px_rgba(36,25,23,0.03),inset_0_-1px_0_rgba(255,255,255,0.6)]">
+            <div
+                class="max-w-5xl mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+                <a href="index.html"
+                    class="btn-tactile relative overflow-hidden group flex items-center gap-gutter-sm rounded-full pr-gutter-sm py-gutter-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary active:scale-[0.97] transition-transform duration-state-change shrink-0">
+                    <span
+                        class="w-9 h-9 rounded-full bg-gradient-to-br from-light-primary-container to-light-primary text-light-on-primary flex items-center justify-center shadow-[0_4px_14px_rgba(152,50,36,0.28),inset_0_1px_0_rgba(255,255,255,0.4)] group-hover:scale-105 transition-transform duration-state-change shrink-0">
+                        <span class="material-symbols-outlined text-[19px]"
+                            style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                    </span>
+                    <span class="font-headline text-title-lg text-light-on-surface whitespace-nowrap"
+                        data-design-text-token="title-lg">HEARTlove</span>
+                </a>
+
+                <!-- Desktop Segmented Pill Navigation (3 Destinations) -->
+                <nav aria-label="เมนูหลัก"
+                    class="hidden md:flex items-center gap-gutter-xs bg-light-surface-container-low/80 backdrop-blur-md p-gutter-xs rounded-full border border-light-outline-variant/50 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)]">
+                    <a href="index.html"
+                        class="btn-tactile relative overflow-hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-lowest/50 font-label text-label-lg active:scale-[0.96] transition-[transform,background-color,color] duration-state-change">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+                        <span data-design-text-token="label-lg">ถามเงียบๆ</span>
+                    </a>
+                    <a href="consult.html"
+                        class="btn-tactile relative overflow-hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-lowest/50 font-label text-label-lg active:scale-[0.96] transition-[transform,background-color,color] duration-state-change">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">forum</span>
+                        <span data-design-text-token="label-lg">ฟีดคำปรึกษา</span>
+                    </a>
+                    <a href="openchat.html" aria-current="page"
+                        class="btn-tactile relative overflow-hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-[0_2px_10px_rgba(36,25,23,0.06),inset_0_1px_0_rgba(255,255,255,0.9)] active:scale-[0.96] transition-[transform,background-color,color,box-shadow] duration-state-change">
+                        <span class="material-symbols-outlined text-[18px]"
+                            style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">chat</span>
+                        <span data-design-text-token="label-lg">Open Chat</span>
+                    </a>
+                </nav>
+
+                <span
+                    class="inline-flex items-center gap-gutter-xs px-gutter-sm md:px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-surface-container-lowest/90 ring-1 ring-light-outline-variant/45 text-light-on-surface-variant shadow-[0_2px_8px_rgba(36,25,23,0.03),inset_0_1px_0_rgba(255,255,255,0.85)] shrink-0">
+                    <span class="w-2 h-2 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+                    <span class="material-symbols-outlined text-[15px] md:text-[16px] text-light-primary"
+                        aria-hidden="true">shield_lock</span>
+                    <span class="font-label text-label-md whitespace-nowrap"
+                        data-design-text-token="label-md">ไม่ระบุตัวตน 100%</span>
+                </span>
+            </div>
+        </header>
+
+        <!-- Main Single-Room Open Chat Layout -->
+        <main
+            class="relative z-10 flex-1 max-w-4xl w-full mx-auto px-gutter-md md:px-gutter-lg pt-gutter-md md:py-gutter-lg flex flex-col">
+
+            <!-- Live Open Chat Card -->
+            <section
+                class="flex-1 bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-surface-container-lowest/95 ring-1 ring-light-outline-variant/45 rounded-xl shadow-[0_16px_42px_rgba(36,25,23,0.07),inset_0_1px_0_rgba(255,255,255,0.92)] flex flex-col overflow-hidden min-h-[540px] md:min-h-[620px]">
+
+                <!-- Chat Room Header (No Refresh Button) -->
+                <header
+                    class="px-gutter-md md:px-gutter-lg py-gutter-md border-b border-light-outline-variant/50 bg-light-surface-container-low/50 flex items-center justify-between gap-gutter-md">
+                    <div class="flex items-center gap-gutter-sm min-w-0">
+                        <span
+                            class="w-11 h-11 rounded-full bg-gradient-to-br from-light-primary-container to-light-primary text-light-on-primary flex items-center justify-center shadow-[0_4px_12px_rgba(152,50,36,0.22)] shrink-0">
+                            <span class="material-symbols-outlined text-[22px]"
+                                style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">forum</span>
+                        </span>
+                        <div class="min-w-0">
+                            <h1 class="font-headline text-title-lg text-light-on-surface truncate"
+                                data-design-text-token="title-lg">Open Chat — HEARTlove</h1>
+                        </div>
+                    </div>
+
+                </header>
+
+                <!-- Compact Nickname / Alias Bar -->
+                <div
+                    class="px-gutter-md md:px-gutter-lg py-gutter-xs border-b border-light-outline-variant/40 bg-light-surface-container-low/30 flex flex-wrap items-center justify-between gap-gutter-sm">
+                    <div class="flex items-center gap-gutter-xs flex-1 min-w-[200px]">
+                        <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0"
+                            aria-hidden="true">badge</span>
+                        <label for="chat-alias-input"
+                            class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap"
+                            data-design-text-token="label-md">นามแฝงของคุณ:</label>
+                        <input id="chat-alias-input" type="text" maxlength="24" placeholder="เช่น ผู้รับฟัง #204"
+                            class="flex-1 max-w-xs rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant/60 px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                    </div>
+                </div>
+
+                <!-- Chat Message Stream -->
+                <div id="chat-messages"
+                    class="flex-1 p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md overflow-y-auto max-h-[593px] min-h-[340px]"
+                    data-stitch-vh="max-h-[593px]===max-h-[58vh]"></div>
+
+                <!-- Chat Composer Footer -->
+                <footer
+                    class="p-gutter-md border-t border-light-outline-variant/50 bg-light-surface-container-low/40 flex flex-col gap-gutter-sm">
+                    <div class="flex flex-wrap items-center gap-gutter-xs">
+                        <span class="font-label text-label-md text-light-on-surface-variant">ส่งอิโมจิ:</span>
+                        <button type="button" data-emoji="❤️"
+                            class="chat-emoji-btn btn-tactile relative overflow-hidden px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/50 text-light-on-surface hover:bg-light-surface-container active:scale-90 transition-transform duration-state-change">❤️</button>
+                        <button type="button" data-emoji="🫂"
+                            class="chat-emoji-btn btn-tactile relative overflow-hidden px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/50 text-light-on-surface hover:bg-light-surface-container active:scale-90 transition-transform duration-state-change">🫂</button>
+                        <button type="button" data-emoji="✨"
+                            class="chat-emoji-btn btn-tactile relative overflow-hidden px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/50 text-light-on-surface hover:bg-light-surface-container active:scale-90 transition-transform duration-state-change">✨</button>
+                        <button type="button" data-emoji="🥺"
+                            class="chat-emoji-btn btn-tactile relative overflow-hidden px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/50 text-light-on-surface hover:bg-light-surface-container active:scale-90 transition-transform duration-state-change">🥺</button>
+                        <button type="button" data-emoji="💪"
+                            class="chat-emoji-btn btn-tactile relative overflow-hidden px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/50 text-light-on-surface hover:bg-light-surface-container active:scale-90 transition-transform duration-state-change">💪</button>
+                        <button type="button" data-emoji="🌷"
+                            class="chat-emoji-btn btn-tactile relative overflow-hidden px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/80 border border-light-outline-variant/50 text-light-on-surface hover:bg-light-surface-container active:scale-90 transition-transform duration-state-change">🌷</button>
+                    </div>
+
+                    <div class="flex items-center gap-gutter-sm">
+                        <input id="chat-message-input" type="text" maxlength="300" placeholder="พิมพ์ข้อความ..."
+                            class="flex-1 min-w-0 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant/70 px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                        <button id="chat-send-btn" data-component-id="button-primary" data-component-type="button"
+                            data-component-variant="primary" type="button"
+                            class="btn-tactile btn-sheen relative overflow-hidden inline-flex items-center justify-center gap-gutter-xs bg-gradient-to-b from-light-primary-container to-light-primary text-light-on-primary px-gutter-md md:px-gutter-lg py-gutter-sm min-h-10 rounded-full border border-light-surface-container-lowest/30 shadow-[0_6px_18px_rgba(152,50,36,0.26),inset_0_1px_0_rgba(255,255,255,0.38)] hover:-translate-y-0.5 hover:shadow-[0_10px_24px_rgba(152,50,36,0.34)] active:translate-y-0 active:scale-[0.97] transition-[transform,box-shadow] duration-state-change shrink-0">
+                            <span class="font-label text-label-lg" data-design-text-token="label-lg">ส่งข้อความ</span>
+                            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                        </button>
+                    </div>
+                </footer>
+            </section>
+
+        </main>
+
+        <!-- Mobile Bottom Tab Navigation (3 Destinations) -->
+        <nav aria-label="เมนูหลักมือถือ"
+            class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-light-surface/90 backdrop-blur-md border-t border-light-outline-variant/50 shadow-[0_-4px_20px_rgba(36,25,23,0.05)] flex items-stretch justify-around px-2">
+            <a href="index.html"
+                class="flex-1 flex flex-col items-center justify-center gap-0.5 py-2 text-light-on-surface-variant hover:text-light-on-surface border-t-2 border-transparent font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_note</span>
+                <span>ถามเงียบๆ</span>
+            </a>
+            <a href="consult.html"
+                class="flex-1 flex flex-col items-center justify-center gap-0.5 py-2 text-light-on-surface-variant hover:text-light-on-surface border-t-2 border-transparent font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">forum</span>
+                <span>ฟีดคำปรึกษา</span>
+            </a>
+            <a href="openchat.html" aria-current="page"
+                class="flex-1 flex flex-col items-center justify-center gap-0.5 py-2 text-light-primary border-t-2 border-light-primary font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;"
+                    aria-hidden="true">chat</span>
+                <span>Open Chat</span>
+            </a>
+        </nav>
+
+    </div>
+
+    <script>
+        (function () {
+            const FIREBASE_DB_URL = 'https://love-web-38665-default-rtdb.asia-southeast1.firebasedatabase.app';
+            const ROOM_PATH = 'openchat/main';
+            const CHAT_STORAGE_KEY = 'khangkan_openchat_main_v1';
+            const ALIAS_STORAGE_KEY = 'khangkan_chat_alias_v1';
+
+            const myClientId = (() => {
+                try {
+                    let id = localStorage.getItem('khangkan_client_id_v1');
+                    if (!id) {
+                        id = 'u_' + Math.random().toString(36).slice(2, 10);
+                        localStorage.setItem('khangkan_client_id_v1', id);
+                    }
+                    return id;
+                } catch (e) {
+                    return 'u_guest';
+                }
+            })();
+
+            const defaultAlias = 'ผู้รับฟัง #' + (Math.floor(Math.random() * 500) + 100);
+            const aliasInput = document.getElementById('chat-alias-input');
+            try {
+                const savedAlias = localStorage.getItem(ALIAS_STORAGE_KEY);
+                if (savedAlias) aliasInput.value = savedAlias;
+            } catch (e) { }
+            aliasInput.addEventListener('input', () => {
+                try { localStorage.setItem(ALIAS_STORAGE_KEY, aliasInput.value); } catch (e) { }
+            });
+
+            const toastContainer = document.getElementById('chat-toast-container');
+            function showToast(message, iconName) {
+                if (!toastContainer) return;
+                const toast = document.createElement('div');
+                toast.className = 'animate-surface-in pointer-events-auto inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-inverse-surface/95 backdrop-blur-md text-light-inverse-on-surface shadow-[0_10px_28px_rgba(36,25,23,0.22)] border border-light-surface-container-lowest/15';
+                toast.innerHTML = `
+          <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">${iconName || 'chat'}</span>
+          <span class="font-label text-label-md">${message}</span>
+        `;
+                toastContainer.appendChild(toast);
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    toast.style.transform = 'translateY(6px)';
+                    toast.style.transition = 'opacity 200ms ease, transform 200ms ease';
+                    setTimeout(() => toast.remove(), 220);
+                }, 2200);
+            }
+
+            document.addEventListener('click', (e) => {
+                const btn = e.target.closest('.btn-tactile');
+                if (!btn || btn.disabled) return;
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX ? e.clientX - rect.left : rect.width / 2;
+                const y = e.clientY ? e.clientY - rect.top : rect.height / 2;
+                const ripple = document.createElement('span');
+                const isPrimary = btn.classList.contains('text-light-on-primary') || btn.dataset.componentVariant === 'primary';
+                ripple.className = 'btn-ripple-circle' + (isPrimary ? '' : ' btn-ripple-dark');
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                btn.appendChild(ripple);
+                setTimeout(() => ripple.remove(), 540);
+            });
+
+            function formatRelativeTime(ts) {
+                const numTs = typeof ts === 'string' ? Number(ts) : ts;
+                if (!numTs || Number.isNaN(numTs)) return 'เมื่อสักครู่';
+                const diffSec = Math.max(0, Math.floor((Date.now() - numTs) / 1000));
+                if (diffSec < 60) return 'เมื่อสักครู่';
+                if (diffSec < 3600) return `${Math.floor(diffSec / 60)} นาทีที่แล้ว`;
+                if (diffSec < 86400) return `${Math.floor(diffSec / 3600)} ชั่วโมงที่แล้ว`;
+                if (diffSec < 604800) return `${Math.floor(diffSec / 86400)} วันที่แล้ว`;
+                try {
+                    return new Date(numTs).toLocaleDateString('th-TH', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+                } catch (e) {
+                    return 'เมื่อสักครู่';
+                }
+            }
+
+            setInterval(() => {
+                document.querySelectorAll('.chat-rel-time[data-created-at]').forEach((el) => {
+                    el.textContent = formatRelativeTime(el.dataset.createdAt);
+                });
+            }, 15000);
+
+            let messagesMap = {};
+            let lastRenderedSignature = '';
+
+            const chatMessagesEl = document.getElementById('chat-messages');
+            const chatInput = document.getElementById('chat-message-input');
+            const chatSendBtn = document.getElementById('chat-send-btn');
+            const emojiBtns = document.querySelectorAll('.chat-emoji-btn');
+
+            let syncChannel = null;
+            try {
+                if ('BroadcastChannel' in window) {
+                    syncChannel = new BroadcastChannel('khangkan_openchat_main_sync_v1');
+                    syncChannel.onmessage = () => {
+                        const local = getLocalMessages();
+                        mergeMessagesList(local);
+                    };
+                }
+            } catch (e) { }
+
+            function getLocalMessages() {
+                try {
+                    const raw = localStorage.getItem(CHAT_STORAGE_KEY);
+                    if (!raw) return [];
+                    const parsed = JSON.parse(raw);
+                    return Array.isArray(parsed) ? parsed : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function setLocalMessages(list) {
+                try {
+                    localStorage.setItem(CHAT_STORAGE_KEY, JSON.stringify(list));
+                    if (syncChannel) syncChannel.postMessage({ type: 'chat-sync' });
+                } catch (e) { }
+            }
+
+            function getSortedMessages() {
+                return Object.values(messagesMap).sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+            }
+
+            function mergeMessagesList(list) {
+                if (!Array.isArray(list)) return;
+                list.forEach((msg) => {
+                    if (msg && msg.id) {
+                        messagesMap[msg.id] = msg;
+                    }
+                });
+                renderMessages();
+            }
+
+            function renderMessages() {
+                const list = getSortedMessages();
+                const sig = list.map((m) => m.id + ':' + (m.createdAt || '')).join('|');
+                if (sig === lastRenderedSignature && chatMessagesEl.childElementCount > 0) {
+                    return;
+                }
+                lastRenderedSignature = sig;
+
+                chatMessagesEl.innerHTML = '';
+                if (list.length === 0) {
+                    const emptyRoom = document.createElement('div');
+                    emptyRoom.className = 'flex-1 flex flex-col items-center justify-center text-center gap-gutter-xs py-gutter-xl';
+                    emptyRoom.innerHTML = `
+            <span class="w-12 h-12 rounded-full bg-light-surface-container-low border border-light-outline-variant/60 flex items-center justify-center text-light-primary">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chat_bubble_outline</span>
+            </span>
+            <p class="font-title text-title-md text-light-on-surface">ยังไม่มีข้อความในห้องแชท</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-balance max-w-xs">เริ่มพิมพ์ทักทายหรือส่งกำลังใจให้เพื่อนๆ ที่เข้ามาในห้องนี้ได้เลย</p>
+          `;
+                    chatMessagesEl.appendChild(emptyRoom);
+                    return;
+                }
+
+                list.forEach((msg) => {
+                    const isMe = msg.clientId === myClientId;
+                    const row = document.createElement('div');
+                    row.className = `animate-surface-in flex items-end gap-gutter-xs ${isMe ? 'justify-end' : 'justify-start'}`;
+
+                    if (!isMe) {
+                        const avatar = document.createElement('span');
+                        avatar.className = 'w-8 h-8 rounded-full bg-light-surface-container-high border border-light-outline-variant/50 text-light-primary flex items-center justify-center font-label text-label-md shrink-0 mb-0.5';
+                        const firstChar = (msg.sender || 'ผ').trim().charAt(0) || 'ผ';
+                        avatar.textContent = firstChar;
+                        avatar.setAttribute('aria-hidden', 'true');
+                        row.appendChild(avatar);
+                    }
+
+                    const contentCol = document.createElement('div');
+                    contentCol.className = `flex flex-col gap-gutter-xs max-w-[80%] md:max-w-[70%] ${isMe ? 'items-end' : 'items-start'}`;
+
+                    const meta = document.createElement('div');
+                    meta.className = 'flex items-center gap-gutter-xs px-gutter-xs';
+                    const senderSpan = document.createElement('span');
+                    senderSpan.className = 'font-label text-label-md text-light-on-surface-variant';
+                    senderSpan.textContent = isMe ? ((msg.sender || 'คุณ') + ' (คุณ)') : (msg.sender || 'ผู้รับฟัง');
+                    const timeSpan = document.createElement('span');
+                    timeSpan.className = 'chat-rel-time font-body text-body-sm text-light-on-surface-variant tabular-nums';
+                    if (msg.createdAt) timeSpan.dataset.createdAt = String(msg.createdAt);
+                    timeSpan.textContent = formatRelativeTime(msg.createdAt);
+                    meta.appendChild(senderSpan);
+                    meta.appendChild(timeSpan);
+
+                    const bubble = document.createElement('div');
+                    bubble.className = isMe
+                        ? 'rounded-xl rounded-br-sm px-gutter-md py-gutter-sm bg-gradient-to-b from-light-primary-container to-light-primary text-light-on-primary shadow-[0_6px_18px_rgba(152,50,36,0.2),inset_0_1px_0_rgba(255,255,255,0.3)] font-body text-body-md text-pretty break-words'
+                        : 'rounded-xl rounded-bl-sm px-gutter-md py-gutter-sm bg-light-surface-container-low/95 border border-light-outline-variant/50 text-light-on-surface shadow-[0_4px_12px_rgba(36,25,23,0.04)] font-body text-body-md text-pretty break-words';
+                    bubble.textContent = msg.text;
+
+                    contentCol.appendChild(meta);
+                    contentCol.appendChild(bubble);
+                    row.appendChild(contentCol);
+                    chatMessagesEl.appendChild(row);
+                });
+
+                chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
+            }
+
+            async function fetchOnlineMessages() {
+                if (!FIREBASE_DB_URL) return null;
+                try {
+                    const res = await fetch(`${FIREBASE_DB_URL.replace(/\/$/, '')}/${ROOM_PATH}.json`);
+                    if (!res.ok) return null;
+                    const data = await res.json();
+                    if (!data) return [];
+                    return Object.keys(data)
+                        .map((key) => ({ id: key, ...data[key] }))
+                        .sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+                } catch (e) {
+                    return null;
+                }
+            }
+
+            async function pushOnlineMessage(msg) {
+                if (!FIREBASE_DB_URL) return false;
+                try {
+                    const res = await fetch(`${FIREBASE_DB_URL.replace(/\/$/, '')}/${ROOM_PATH}/${msg.id}.json`, {
+                        method: 'PUT',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(msg)
+                    });
+                    return res.ok;
+                } catch (e) {
+                    return false;
+                }
+            }
+
+            function startRealtimeStream() {
+                if (!FIREBASE_DB_URL || typeof EventSource === 'undefined') return;
+                try {
+                    const streamUrl = `${FIREBASE_DB_URL.replace(/\/$/, '')}/${ROOM_PATH}.json`;
+                    const evtSource = new EventSource(streamUrl);
+
+                    const handleEvent = (e) => {
+                        try {
+                            const payload = JSON.parse(e.data);
+                            if (!payload) return;
+                            const { path, data } = payload;
+                            if (path === '/') {
+                                if (data && typeof data === 'object') {
+                                    messagesMap = {};
+                                    Object.keys(data).forEach((key) => {
+                                        if (data[key]) messagesMap[key] = { id: key, ...data[key] };
+                                    });
+                                } else if (data === null) {
+                                    messagesMap = {};
+                                }
+                            } else if (path && path.startsWith('/')) {
+                                const msgId = path.slice(1).split('/')[0];
+                                if (msgId) {
+                                    if (data === null) {
+                                        delete messagesMap[msgId];
+                                    } else if (typeof data === 'object') {
+                                        messagesMap[msgId] = { id: msgId, ...data };
+                                    }
+                                }
+                            }
+                            const sorted = getSortedMessages();
+                            setLocalMessages(sorted);
+                            renderMessages();
+                        } catch (err) { }
+                    };
+
+                    evtSource.addEventListener('put', handleEvent);
+                    evtSource.addEventListener('patch', handleEvent);
+                } catch (e) { }
+            }
+
+            async function loadMessages() {
+                const online = await fetchOnlineMessages();
+                if (online !== null) {
+                    messagesMap = {};
+                    online.forEach((m) => {
+                        if (m && m.id) messagesMap[m.id] = m;
+                    });
+                    setLocalMessages(getSortedMessages());
+                    renderMessages();
+                } else {
+                    mergeMessagesList(getLocalMessages());
+                }
+            }
+
+            async function sendMessage() {
+                const text = chatInput.value.trim();
+                if (!text) {
+                    chatInput.focus();
+                    return;
+                }
+                const sender = aliasInput.value.trim() || defaultAlias;
+                const msg = {
+                    id: 'msg_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
+                    clientId: myClientId,
+                    sender: sender,
+                    text: text,
+                    createdAt: Date.now()
+                };
+                messagesMap[msg.id] = msg;
+                setLocalMessages(getSortedMessages());
+                chatInput.value = '';
+                renderMessages();
+                await pushOnlineMessage(msg);
+            }
+
+            chatSendBtn.addEventListener('click', sendMessage);
+            chatInput.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    sendMessage();
+                }
+            });
+
+            emojiBtns.forEach((emojiBtn) => {
+                emojiBtn.addEventListener('click', () => {
+                    const emoji = emojiBtn.dataset.emoji || '';
+                    const start = chatInput.selectionStart ?? chatInput.value.length;
+                    const end = chatInput.selectionEnd ?? chatInput.value.length;
+                    chatInput.value = chatInput.value.slice(0, start) + emoji + chatInput.value.slice(end);
+                    chatInput.focus();
+                    const pos = start + emoji.length;
+                    chatInput.setSelectionRange(pos, pos);
+                });
+            });
+
+            mergeMessagesList(getLocalMessages());
+            loadMessages();
+            startRealtimeStream();
+            if (FIREBASE_DB_URL) {
+                setInterval(loadMessages, 2500);
+            }
+        })();
+    </script>
+
+
+</body>
+
+</html>
